@@ -70,7 +70,7 @@ Open http://localhost:3001 in your browser.
 
 ## Running Tests
 
-The test suite includes 14 integration and unit tests that cover schema validation, collection fetching, ticket creation, and status updates. The database queries are mocked, so the tests run instantly without needing a running database container:
+The test suite includes 20 integration and unit tests that cover schema validation, collection fetching, ticket creation, status updates, and the comments timeline. The database queries are mocked, so the tests run instantly without needing a running database container:
 
 ```bash
 npm run test
